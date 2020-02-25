@@ -1,0 +1,17 @@
+# HasPasswordChangeCount
+
+``` swift
+public protocol HasPasswordChangeCount
+```
+
+## Conforming Types
+
+[`HasPasswordChangeCount.HasRequestResetPasswordContext.ResetPasswordContext.PasswordResettable.PasswordResettable.PasswordResettable.PasswordResettable.ModelPayloadType`](HasPasswordChangeCount_HasRequestResetPasswordContext_ResetPasswordContext_PasswordResettable_PasswordResettable_PasswordResettable_PasswordResettable_ModelPayloadType), [`HasPasswordChangeCount.HasRequestResetPasswordContext.ResetPasswordContext.PasswordResettable`](HasPasswordChangeCount_HasRequestResetPasswordContext_ResetPasswordContext_PasswordResettable)
+
+## Requirements
+
+## HasRequestResetPasswordContext
+
+``` swift
+public protocol HasRequestResetPasswordContext
+```
